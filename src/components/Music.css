@@ -1,9 +1,9 @@
-.lastfm {
+.listenbrainz {
   position: relative;
   isolation: isolate;
 }
 
-.lastfm .lastfm-art {
+.listenbrainz .listenbrainz-art {
   position: absolute;
   top: -3rem;
   right: -5rem;
@@ -18,23 +18,23 @@
 
 }
 
-.lastfm ul {
+.listenbrainz ul {
   list-style: none;
   padding: 0;
   max-width: 75%;
 }
 
-.lastfm-link {
+.listenbrainz-link {
   display: flex;
   justify-content: flex-end;
 }
 
 @media (max-width: 1024px) {
-  .lastfm .sigily {
+  .listenbrainz .sigily {
     display: none;
   }
 
-  .lastfm .lastfm-art {
+  .listenbrainz .listenbrainz-art {
     right: 0;
     width: min(12rem, 100%);
   }
